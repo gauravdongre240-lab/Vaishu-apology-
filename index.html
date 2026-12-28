@@ -3,105 +3,125 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#190d2b">
-<title>I'm Sorry, Vaishu ❤️</title>
+<meta name="theme-color" content="#180d31">
+<title>Sorry Vaishu ❤️</title>
 <style>
-:root{--pink:#ff5fa2;--pink2:#ff9ac6;--cream:#fff1f8;--night:#170d2b}
+:root{--pink:#ff3f9b;--rose:#ff78bb;--purple:#1b1036;--cream:#fff0f8}
 *{box-sizing:border-box}
-body{margin:0;color:var(--cream);font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(ellipse at top,#49204e 0%,#211233 48%,#100a20 100%);min-height:100vh;overflow-x:hidden}
-#stars,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
-.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.65;animation:twinkle 2.5s infinite alternate}
-@keyframes twinkle{to{opacity:.15;transform:scale(.55)}}
-.heart{position:absolute;bottom:-40px;color:var(--pink);animation:floatUp linear forwards;opacity:.8}
-@keyframes floatUp{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
-.wrap{position:relative;z-index:1;width:min(900px,100%);margin:auto;padding:22px 16px 44px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 2px 24px}
-.brand{font-weight:800;letter-spacing:.3px;color:#ffd8ea}
-.pill,.btn{border:1px solid #ff80bb;background:linear-gradient(135deg,#ff68a9,#e83d91);color:#2b0d27;border-radius:999px;padding:12px 18px;font-weight:800;cursor:pointer;box-shadow:0 0 22px #ff4d9b44}
-.pill{font-size:14px}
-.hero{text-align:center;padding:20px 10px 10px}
-.eyebrow{color:#ffabd0;letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:700}
-h1{font-size:clamp(42px,10vw,82px);line-height:1.03;margin:14px 0;color:#ff80b8;text-shadow:0 0 28px #ff3e9b66}
-h1 span{display:block;color:#fff1f8;font-size:.64em;margin-top:8px}
-.subtitle{font-size:clamp(16px,3.5vw,20px);line-height:1.7;max-width:650px;margin:20px auto;color:#fbe4f0}
-.art{font-size:clamp(76px,19vw,140px);margin:12px auto 18px;filter:drop-shadow(0 0 24px #ff5fa266);animation:bob 3s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-8px)}}
-.card{max-width:680px;margin:20px auto;background:#ffffff0b;border:1px solid #ff8fc344;border-radius:26px;padding:24px 20px;box-shadow:0 14px 45px #0002;backdrop-filter:blur(8px)}
-.card h2{color:#ff9cc8;margin:0 0 12px;font-size:24px}
-.message{font-size:17px;line-height:1.9;white-space:pre-line}
-.sign{font-family:Georgia,serif;font-style:italic;font-size:22px;color:#ff9cc8;margin-top:18px}
-.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:22px auto}
-.btn{font-size:16px;min-height:48px}
-.btn.secondary{background:#ffffff0d;color:#ffe5f1;border-color:#ff9bc866;box-shadow:none}
-.btn:active{transform:scale(.98)}
-#response{min-height:30px;text-align:center;color:#ffd3e7;font-weight:700;margin:8px 0}
-footer{text-align:center;color:#d7b4cb;font-size:13px;margin-top:32px}
-.small{font-size:13px;color:#d8bdd0;text-align:center;line-height:1.6}
-.confetti{position:fixed;top:-20px;z-index:5;pointer-events:none;animation:fall 3s linear forwards}
-@keyframes fall{to{transform:translateY(110vh) rotate(650deg);opacity:.1}}
-@media(min-width:700px){.card{padding:30px 34px}.hero{padding-top:35px}}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#fff;background:radial-gradient(circle at 15% 15%,#50206d 0,transparent 35%),radial-gradient(circle at 85% 75%,#3b174f 0,transparent 32%),linear-gradient(145deg,#08071b,#1b0d34 55%,#08071b);min-height:100vh;overflow-x:hidden}
+.stars,.stars:before,.stars:after{position:fixed;inset:0;pointer-events:none;content:"";background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ff8dcc 1px,transparent 1.5px);background-size:83px 83px,137px 137px;background-position:0 0,40px 60px;opacity:.25;animation:twinkle 6s ease-in-out infinite alternate}
+.stars:before{opacity:.25;transform:translateY(30px)}.stars:after{opacity:.2;transform:translateX(25px)}
+@keyframes twinkle{to{opacity:.55}}
+.wrap{width:min(920px,92%);margin:auto;padding:28px 0 44px;position:relative}
+.top{text-align:center;margin:12px 0 24px}
+.pill{display:inline-block;padding:8px 15px;border:1px solid #ff78bb77;border-radius:99px;background:#ffffff0c;color:#ffd8ed;font-size:.9rem}
+h1{font-size:clamp(2.7rem,10vw,5.8rem);line-height:1.03;margin:18px 0 8px;color:#ff68b3;text-shadow:0 0 10px #ff3f9b,0 0 35px #ff3f9b66;font-family:Georgia,serif;font-style:italic}
+.subtitle{font-size:clamp(1rem,3vw,1.25rem);color:#f9d8eb}
+.panel{background:#170e2edb;border:1px solid #ff68b366;border-radius:25px;padding:24px;box-shadow:0 0 35px #ff3f9b20;backdrop-filter:blur(8px);margin:18px 0}
+.hero{display:grid;grid-template-columns:1fr 1.2fr;gap:22px;align-items:center}
+.teddy{font-size:clamp(6rem,18vw,10rem);text-align:center;filter:drop-shadow(0 10px 18px #0005);animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-2deg)}}
+.heart{color:#ff4e9f;font-size:2rem;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+.note{background:#ffe0ed;color:#4a1536;padding:20px;border-radius:8px 20px 10px 20px;transform:rotate(1deg);box-shadow:0 10px 25px #0003}
+.note h2{margin:0 0 10px;color:#bd155c}.note p{margin:8px 0}
+.message{text-align:center;font-size:1.05rem;line-height:1.8;color:#ffe7f3}
+.message strong{color:#ff8cc8}
+.btn{border:0;border-radius:99px;padding:14px 22px;font-size:1.05rem;font-weight:750;cursor:pointer;color:white;background:linear-gradient(100deg,#ff278c,#ff5da7);box-shadow:0 0 24px #ff278c55;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.center{text-align:center}
+.hidden{display:none}
+#surprise{margin-top:18px;background:#fff0f8;color:#6b1745;border-radius:18px;padding:18px;line-height:1.7;animation:pop .45s ease}
+@keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+.music{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;color:#f7cce3}
+.small{font-size:.85rem;color:#d7b7d4;text-align:center;margin-top:24px}
+.float{position:fixed;bottom:-40px;font-size:22px;opacity:.7;animation:rise linear forwards;pointer-events:none;z-index:5}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+footer{text-align:center;color:#f4b9dc;padding:8px}
+@media(max-width:650px){.hero{grid-template-columns:1fr}.teddy{font-size:7rem}.panel{padding:18px}.note{transform:none}.wrap{padding-top:18px}}
 </style>
 </head>
 <body>
-<div id="stars"></div><div class="hearts" id="hearts"></div>
+<div class="stars"></div>
 <main class="wrap">
   <header class="top">
-    <div class="brand">💗 Gaurav <span style="color:#ff78b5">♥</span> Vaishu</div>
-    <button class="pill" id="musicBtn" type="button">♫ Play soft music</button>
+    <span class="pill">💌 Ek special message sirf Vaishu ke liye</span>
+    <h1>I'm Sorry,<br>Vaishu ❤️</h1>
+    <div class="subtitle">Mujhse galti ho gayi... 🥺</div>
   </header>
-  <section class="hero">
-    <div class="eyebrow">A little note from my heart</div>
-    <h1>I'm Sorry<span>Vaishu ❤️</span></h1>
-    <div class="art" aria-label="two hearts">💗🥺💗</div>
-    <p class="subtitle">Mujhse galti hui, aur main dil se sorry hoon.<br> Tum mere liye bahut special ho, Vaishu.</p>
-    <div class="actions">
-      <button class="btn" id="readBtn" type="button">Read my message 💌</button>
-      <button class="btn secondary" id="heartBtn" type="button">Send a little love 💕</button>
+
+  <section class="panel hero">
+    <div>
+      <div class="teddy" aria-label="cute teddy bear">🧸</div>
+      <div class="center"><span class="heart">♥</span> <span style="color:#ffd8ed">Sorry Vaishu</span> <span class="heart">♥</span></div>
+    </div>
+    <div class="note">
+      <h2>Ek chhoti si maafi… 💗</h2>
+      <p>🥺 <b>Meri galti:</b> Ho gayi yaar…</p>
+      <p>💌 <b>Meri maafi:</b> Dil se hai.</p>
+      <p>🫶 <b>Meri request:</b> Ek baar meri baat sun lo.</p>
+      <p>❤️ <b>Mera promise:</b> Main apni galti sudharne ki poori koshish karunga.</p>
     </div>
   </section>
-  <section class="card" id="letter">
-    <h2>Dear Vaishu, 🫶</h2>
-    <div class="message">Mujhe pata hai ki mujhse galti hui aur meri wajah se tumhe bura laga. Iske liye main dil se maafi maangta hoon.
 
-Main apni galti ko halka nahi samajhna chahta. Tumhari feelings mere liye important hain, aur mujhe apni baaton aur actions ka dhyan rakhna chahiye tha.
-
-Main sirf “sorry” bolkar baat khatam nahi karna chahta — main koshish karunga ki apni galti se seekhun aur use dobara na dohraun. Tumhe agar thoda waqt chahiye, main uski bhi respect karunga.
-
-Tum mere liye bahut special ho, Vaishu. Jab tum ready ho, main tumhari baat sunna chahta hoon — bina bahas kiye, sach mein samajhne ke liye.
-
-Please mujhe maaf karne ke liye jaldi mat karna. Bas itna jaan lo ki mujhe apni galti ka ehsaas hai, aur I'm truly sorry. ❤️</div>
-    <div class="sign">Always with care,<br>Gaurav ❤️</div>
-  </section>
-  <section class="card" style="text-align:center">
-    <h2>Can we talk when you're ready? 🌷</h2>
-    <p class="message" style="margin-bottom:18px">Tumhari feelings matter karti hain. Main tumhe sunne ke liye ready hoon.</p>
-    <div class="actions">
-      <button class="btn" id="forgiveBtn" type="button">Okay, let's talk 💗</button>
-      <button class="btn secondary" id="laterBtn" type="button">I need some time 🌙</button>
+  <section class="panel message">
+    <div class="heart">♡</div>
+    Vaishu, tum mere liye bahut <strong>special</strong> ho. ❤️<br>
+    Main apni galti ko chhota nahi bataunga — bas sach mein sorry kehna chahta hoon.<br>
+    Tumhari feelings mere liye important hain, aur main chahta hoon ki apne actions se tumhara bharosa phir se jeetun. 🥹
+    <p><strong>Please, jab tum ready ho, meri baat sun lena.</strong></p>
+    <div class="center">
+      <button class="btn" id="forgive">💗 Maaf Kar Do Na… 🥺</button>
+      <div id="surprise" class="hidden">
+        <div style="font-size:2rem">💝✨🧸✨💝</div>
+        <b>Vaishu, tumhari smile priceless hai.</b><br>
+        Main tum par jaldi maaf karne ka pressure nahi daalunga. Bas dil se sorry, aur apni galti sudharne ki koshish pakki. ❤️<br>
+        <span>— Tumhara Gaurav 💌</span>
+      </div>
     </div>
-    <div id="response" role="status" aria-live="polite"></div>
-    <p class="small">Ye buttons sirf is page par message dikhate hain — ye tumhare phone par koi message automatically send nahi karte.</p>
   </section>
-  <section class="actions">
-    <button class="btn secondary" id="shareBtn" type="button">Share this page 🔗</button>
+
+  <section class="panel center">
+    <h2 style="color:#ff8cc8">🎵 Little Love Tune</h2>
+    <p style="color:#e9cce0">Button dabao aur ek chhoti si original melody suno.</p>
+    <div class="music">
+      <button class="btn" id="musicBtn">▶ Play soft tune</button>
+      <span id="musicStatus">Music off</span>
+    </div>
   </section>
-  <p class="small">Ek chhota sa sorry, bina kisi pressure ke. 💞</p>
-  <footer>Made with love by Gaurav, for Vaishu 🌸</footer>
+
+  <section class="center" style="margin-top:24px">
+    <button class="btn" id="shareBtn">🔗 Website share karo</button>
+    <p class="small">Made with care by Gaurav for Vaishu ❤️<br>Maafi dil se, aur badlav actions se.</p>
+  </section>
+  <footer>🌙 Sending you warmth, not pressure. 💗</footer>
 </main>
 <script>
-const stars=document.getElementById('stars');
-for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';stars.appendChild(s)}
-function floatHeart(){const h=document.createElement('span');h.className='heart';h.textContent=['♥','♡','💗','✦'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'%';h.style.fontSize=(16+Math.random()*22)+'px';h.style.animationDuration=(5+Math.random()*5)+'s';document.getElementById('hearts').appendChild(h);setTimeout(()=>h.remove(),10500)}
-setInterval(floatHeart,650);
-function burst(){for(let i=0;i<28;i++){const e=document.createElement('span');e.className='confetti';e.textContent=['💗','💖','✨','🌸'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'%';e.style.animationDelay=Math.random()*.7+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),4000)}}
-document.getElementById('readBtn').onclick=()=>document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'start'});
-document.getElementById('heartBtn').onclick=()=>{burst();document.getElementById('response').textContent='Vaishu ke liye dher saara pyaar 💕'};
-document.getElementById('forgiveBtn').onclick=()=>{document.getElementById('response').textContent='Thank you for hearing me, Vaishu. Main tumhari baat dhyan se sununga. ❤️';burst()};
-document.getElementById('laterBtn').onclick=()=>{document.getElementById('response').textContent='Theek hai, Vaishu. Apna time lo — main tumhari space ki respect karunga. 🌙'};
-document.getElementById('shareBtn').onclick=async()=>{const data={title:"I'm Sorry, Vaishu ❤️",text:"Vaishu, tumhare liye Gaurav ki taraf se ek chhota sa sorry 💗",url:location.href};try{if(navigator.share)await navigator.share(data);else if(navigator.clipboard&&location.protocol!=='file:'){await navigator.clipboard.writeText(location.href);alert('Website link copied!')}else{prompt('Publish karne ke baad apna website link yahan se copy karein:',location.href)}}catch(e){}};
-let audioCtx=null,oscillators=[],musicOn=false,timer=null;
-function playMusic(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){alert('Is browser mein soft music support nahi ho raha.');return}audioCtx=audioCtx||new AC();audioCtx.resume();musicOn=true;document.getElementById('musicBtn').textContent='♫ Pause music';const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];let n=0;function note(){if(!musicOn)return;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=notes[n++%notes.length];gain.gain.setValueAtTime(0.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(0.055,audioCtx.currentTime+.08);gain.gain.exponentialRampToValueAtTime(0.0001,audioCtx.currentTime+.8);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.85);timer=setTimeout(note,650)}note()}
-document.getElementById('musicBtn').onclick=()=>{if(musicOn){musicOn=false;clearTimeout(timer);document.getElementById('musicBtn').textContent='♫ Play soft music'}else playMusic()};
+const forgive=document.getElementById('forgive');
+forgive.addEventListener('click',()=>{
+ const s=document.getElementById('surprise');s.classList.toggle('hidden');
+ forgive.textContent=s.classList.contains('hidden')?'💗 Maaf Kar Do Na… 🥺':'💖 Tumhare liye ek aur hug… 🧸';
+ for(let i=0;i<18;i++)setTimeout(makeHeart,i*75);
+});
+function makeHeart(){const e=document.createElement('div');e.className='float';e.textContent=['💗','💕','✨','💖','🌸'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(3+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),6500)}
+setInterval(()=>{if(Math.random()>.45)makeHeart()},1800);
+
+let ctx=null,oscillators=[],playing=false,loopTimer=null;
+const notes=[523.25,659.25,783.99,659.25,587.33,698.46,783.99,698.46,523.25,587.33,659.25,523.25];
+function stopTune(){playing=false;if(loopTimer)clearTimeout(loopTimer);oscillators.forEach(o=>{try{o.stop()}catch(e){}});oscillators=[];document.getElementById('musicBtn').textContent='▶ Play soft tune';document.getElementById('musicStatus').textContent='Music off'}
+function playPhrase(){
+ if(!playing||!ctx)return;
+ notes.forEach((freq,i)=>{const start=ctx.currentTime+i*.28;const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,start);g.gain.exponentialRampToValueAtTime(.07,start+.04);g.gain.exponentialRampToValueAtTime(.0001,start+.25);o.connect(g);g.connect(ctx.destination);o.start(start);o.stop(start+.27);oscillators.push(o)});
+ loopTimer=setTimeout(()=>{oscillators=[];playPhrase()},notes.length*280+500);
+}
+document.getElementById('musicBtn').addEventListener('click',async()=>{
+ if(playing){stopTune();return}
+ try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();await ctx.resume();playing=true;document.getElementById('musicBtn').textContent='⏸ Stop tune';document.getElementById('musicStatus').textContent='Playing a soft original tune 💗';playPhrase()}catch(e){document.getElementById('musicStatus').textContent='Is browser mein tune play nahi ho payi.'}
+});
+document.getElementById('shareBtn').addEventListener('click',async()=>{
+ const data={title:'Sorry Vaishu ❤️',text:'Vaishu, tumhare liye ek special message 💗',url:location.href};
+ try{if(navigator.share)await navigator.share(data);else if(navigator.clipboard){await navigator.clipboard.writeText(location.href);alert('Website link copy ho gaya! Ab share kar do.')}else{prompt('Website link copy karo:',location.href)}}catch(e){}
+});
 </script>
 </body>
 </html>
